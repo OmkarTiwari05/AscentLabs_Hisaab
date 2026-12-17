@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HISAAB - Split Expenses</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>HISAAB</h1>
+        <p>Split expenses. Stay friends.</p>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Welcome to HISAAB 👋</h2>
+            <p>Manage your group expenses easily.</p>
+        </section>
+
+        <section class="dashboard">
+            <div class="card">
+                <h3>Total Groups</h3>
+                <p id="totalGroups">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Expenses</h3>
+                <p id="totalExpenses">₹0</p>
+            </div>
+        </section>
+
+        
+<section class="groups">
+    <h2>Your Groups</h2>
+
+    <div class="create-group">
+        <input
+            type="text"
+            id="groupName"
+            placeholder="Enter group name"
+        >
+        <button id="addGroupBtn">+ Create Group</button>
+    </div>
+
+    <div id="groupList">
+        <p>No groups created yet.</p>
+    </div>
+</section>
+
+<section id="groupDetails" class="group-details" style="display: none;">
+
+    <h2 id="selectedGroupName">Group Name</h2>
+
+    <h3>Manage Members</h3>
+
+    <div class="create-group">
+        <input
+            type="text"
+            id="memberName"
+            placeholder="Enter member name"
+        >
+
+        <button id="addMemberBtn">+ Add Member</button>
+    </div>
+
+    <div id="memberList"></div>
+
+<section class="expense-section">
+
+    <h3>Manage Expenses</h3>
+
+    <div class="expense-form">
+
+        <input
+            type="text"
+            id="expenseDescription"
+            placeholder="Expense name (e.g. Hotel Booking)"
+        >
+
+        <input
+            type="number"
+            id="expenseAmount"
+            placeholder="Enter amount (₹)"
+            min="0.01"
+            step="0.01"
+        >
+
+        <label>Paid by:</label>
+        <select id="paidBy">
+            <option value="">Select member</option>
+        </select>
+
+        <h4>Split between:</h4>
+        <div id="participantOptions"></div>
+
+        <button id="addExpenseBtn">+ Add Expense</button>
+
+    </div>
+
+    <h3>Expense History</h3>
+    <div id="expenseList"></div>
+
+<h3 class="settlement-heading">Settlement Summary</h3>
+
+<div id="balanceList"></div>
+
+<h3 class="settlement-heading">Minimum Transactions</h3>
+
+<div id="settlementList"></div>
+
+</section>
+
+
+    <button id="backBtn">Back to Groups</button>
+
+</section>
+
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

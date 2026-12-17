@@ -1,0 +1,568 @@
+
+/* =====================================
+   HISAAB - PROFESSIONAL UI
+===================================== */
+
+/* 1. GLOBAL RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #5146c8;
+    --primary-dark: #39319c;
+    --secondary: #29245c;
+    --background: #f4f5fa;
+    --surface: #ffffff;
+    --text: #22223a;
+    --muted: #77778a;
+    --border: #e7e7ef;
+    --success: #168447;
+    --danger: #dc3545;
+    --warning: #e6a323;
+    --radius: 12px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+
+/* 2. HEADER */
+
+header {
+    background: linear-gradient(
+        120deg,
+        #29245c,
+        #42379d
+    );
+
+    color: white;
+    padding: 25px 8%;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+header h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+header p {
+    margin-top: 5px;
+    color: #d5d2ef;
+    font-size: 15px;
+}
+
+
+/* 3. MAIN CONTENT */
+
+main {
+    width: 100%;
+    max-width: 1600px;
+    margin: auto;
+    padding: 35px 8%;
+}
+
+.welcome {
+    margin-bottom: 30px;
+}
+
+.welcome h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+    color: var(--secondary);
+}
+
+
+/* 4. DASHBOARD */
+
+.dashboard {
+    display: flex;
+    gap: 22px;
+    margin-bottom: 35px;
+}
+
+.card {
+    background: var(--surface);
+    padding: 26px;
+    border-radius: var(--radius);
+    flex: 1;
+    box-shadow: 0 3px 14px rgba(0,0,0,0.05);
+    border: 1px solid rgba(0,0,0,0.025);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    color: var(--muted);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.card p {
+    font-size: 29px;
+    font-weight: bold;
+    margin-top: 12px;
+    color: var(--primary);
+}
+
+
+/* 5. GROUP SECTION */
+
+.groups {
+    background: var(--surface);
+    padding: 28px;
+    border-radius: var(--radius);
+    box-shadow: 0 3px 14px rgba(0,0,0,0.04);
+}
+
+.groups h2 {
+    margin-bottom: 20px;
+    color: var(--secondary);
+}
+
+.create-group {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.create-group input {
+    padding: 13px 15px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    flex: 1;
+    max-width: 380px;
+    outline: none;
+    font-size: 14px;
+}
+
+.create-group input:focus,
+.expense-form input:focus,
+.expense-form select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(81,70,200,0.10);
+}
+
+.group-card {
+    background: #f7f7fc;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    border: 1px solid var(--border);
+    transition: 0.2s;
+}
+
+.group-card:hover {
+    border-color: #c9c4f3;
+    transform: translateY(-2px);
+}
+
+.group-card h3 {
+    color: var(--secondary);
+    margin-bottom: 3px;
+}
+
+.group-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* 6. BUTTONS */
+
+button {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.2s, transform 0.2s;
+    margin-bottom: 15px;
+}
+
+button:hover {
+    background: var(--primary-dark);
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+button:focus-visible {
+    outline: 3px solid #aaa3f0;
+    outline-offset: 2px;
+}
+
+.create-group button {
+    margin-bottom: 0;
+}
+
+.delete-btn {
+    background: var(--danger);
+    margin: 0;
+    padding: 9px 14px;
+}
+
+.delete-btn:hover {
+    background: #b02a37;
+}
+
+.edit-btn {
+    background: var(--warning);
+    margin-right: 8px;
+    padding: 9px 14px;
+}
+
+.edit-btn:hover {
+    background: #c58a16;
+}
+
+
+/* 7. GROUP DETAILS */
+
+.group-details {
+    background: var(--surface);
+    padding: 28px;
+    margin-top: 25px;
+    border-radius: var(--radius);
+    box-shadow: 0 3px 14px rgba(0,0,0,0.04);
+}
+
+.group-details h2 {
+    color: var(--secondary);
+    margin-bottom: 22px;
+    font-size: 24px;
+}
+
+.group-details h3 {
+    color: var(--secondary);
+    margin-bottom: 16px;
+}
+
+
+/* 8. MEMBERS */
+
+.member-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f7f7fc;
+    padding: 15px 18px;
+    border-radius: 9px;
+    margin-bottom: 11px;
+    border: 1px solid var(--border);
+    transition: 0.2s;
+}
+
+.member-card:hover {
+    background: #f0effb;
+}
+
+.member-card span {
+    font-weight: 500;
+}
+
+
+/* 9. EXPENSE SECTION */
+
+.expense-section {
+    margin-top: 32px;
+    padding-top: 28px;
+    border-top: 1px solid var(--border);
+}
+
+.expense-section h3 {
+    margin-bottom: 18px;
+    color: var(--secondary);
+}
+
+.expense-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 500px;
+    margin-bottom: 28px;
+    background: #f8f8fc;
+    padding: 22px;
+    border-radius: 11px;
+    border: 1px solid var(--border);
+}
+
+.expense-form input,
+.expense-form select {
+    padding: 13px;
+    border: 1px solid #ddddE8;
+    border-radius: 8px;
+    width: 100%;
+    font-size: 14px;
+    background: white;
+    outline: none;
+}
+
+.expense-form button {
+    margin-bottom: 0;
+}
+
+
+/* 10. PARTICIPANTS */
+
+#participantOptions {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    padding: 12px 0;
+}
+
+.participant-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.participant-option input {
+    width: 17px;
+    height: 17px;
+    accent-color: var(--primary);
+    cursor: pointer;
+}
+
+
+/* 11. EXPENSE HISTORY */
+
+.expense-card {
+    background: #f8f8fc;
+    padding: 22px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 1px solid var(--border);
+    transition: 0.2s;
+}
+
+.expense-card:hover {
+    border-color: #c9c4f3;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+.expense-card h4 {
+    color: var(--secondary);
+    margin-bottom: 12px;
+    font-size: 17px;
+}
+
+.expense-card p {
+    margin: 7px 0;
+    font-size: 14px;
+}
+
+
+/* 12. SETTLEMENT SUMMARY */
+
+.settlement-heading {
+    margin-top: 30px;
+    margin-bottom: 17px;
+    color: var(--secondary);
+    font-size: 19px;
+}
+
+.balance-card,
+.settlement-card {
+    background: #f8f8fc;
+    padding: 17px 20px;
+    border-radius: 9px;
+    margin-bottom: 11px;
+    border: 1px solid var(--border);
+}
+
+.balance-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.positive-balance {
+    color: var(--success);
+    font-weight: bold;
+}
+
+.negative-balance {
+    color: var(--danger);
+    font-weight: bold;
+}
+
+.settlement-card {
+    border-left: 4px solid var(--success);
+}
+
+.settlement-card p {
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+.settlement-empty {
+    color: var(--success);
+    background: #eaf7ef;
+    padding: 15px;
+    border-radius: 9px;
+}
+
+
+/* 13. RESPONSIVE - TABLETS */
+
+@media (max-width: 900px) {
+
+    main {
+        padding: 30px 5%;
+    }
+
+    header {
+        padding: 23px 5%;
+    }
+
+    .dashboard {
+        gap: 15px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+}
+
+
+/* 14. RESPONSIVE - MOBILE */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px 5%;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    main {
+        padding: 23px 4%;
+    }
+
+    .welcome h2 {
+        font-size: 21px;
+    }
+
+    .dashboard {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .card p {
+        font-size: 25px;
+    }
+
+    .groups,
+    .group-details {
+        padding: 19px;
+    }
+
+    .create-group {
+        flex-direction: column;
+    }
+
+    .create-group input {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .create-group button {
+        width: 100%;
+    }
+
+    .group-card {
+        padding: 16px;
+    }
+
+    .member-card {
+        padding: 13px;
+    }
+
+    .expense-form {
+        max-width: 100%;
+        padding: 16px;
+    }
+
+    .expense-card {
+        padding: 16px;
+    }
+
+    .expense-card button {
+        margin-top: 12px;
+    }
+
+    .balance-card {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+        padding: 14px;
+    }
+
+    .settlement-card {
+        padding: 15px;
+    }
+
+    button {
+        padding: 11px 15px;
+    }
+
+}
+
+
+/* 15. SMALL MOBILE SCREENS */
+
+@media (max-width: 380px) {
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    main {
+        padding: 18px 3%;
+    }
+
+    .groups,
+    .group-details {
+        padding: 14px;
+    }
+
+    .expense-card button {
+        font-size: 12px;
+        padding: 9px 10px;
+    }
+
+}
